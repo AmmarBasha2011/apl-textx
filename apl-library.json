@@ -1,0 +1,18 @@
+{
+  "name": "textx",
+  "version": "1.0.0",
+  "title": "مكتبة textx للغة APL",
+  "description": "لغات خاصة بالمجال. كلمات عربية للغة APL تلف حزمة textx.",
+  "entry": "textx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textX"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textx"
+}
